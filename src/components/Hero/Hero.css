@@ -1,0 +1,86 @@
+.hero {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 344px;
+  padding: 64px 24px;
+  border: 1px solid var(--border);
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg-secondary),
+    var(--color-bg-primary)
+  );
+  text-align: center;
+  scroll-margin-top: var(--header-height);
+}
+
+.hero__greeting {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero__name {
+  margin: 16px 0;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.1;
+}
+
+.hero__title {
+  color: var(--color-blue);
+  font-size: 18px;
+}
+
+.hero__bio {
+  max-width: 600px;
+  margin-top: 20px;
+  color: var(--color-text-secondary);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.hero__link {
+  box-sizing: border-box;
+  width: 160px;
+  max-width: 100%;
+  padding: 10px 20px;
+  border: 1px solid var(--color-blue);
+  border-radius: 6px;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.hero__link--primary {
+  background: var(--color-blue);
+}
+
+.hero__link--secondary {
+  background: var(--color-bg-primary);
+}
+
+.hero__link:hover {
+  background: var(--color-hover-secondary);
+}
+
+.hero__link:focus-visible {
+  outline: 2px solid var(--color-text-primary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 48px 20px;
+  }
+}
