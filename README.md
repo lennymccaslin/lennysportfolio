@@ -20,6 +20,8 @@ npm run dev
 
 Edit the files in `src/data` to update the portfolio content. The resume download
 uses `public/resume.pdf`; replace that file when updating the resume.
+Project screenshots are stored in `src/assets` and referenced from
+`src/data/projects.ts`. Projects without an image use a text placeholder.
 
 ## Available scripts
 

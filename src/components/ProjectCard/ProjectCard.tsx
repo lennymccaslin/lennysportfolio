@@ -8,9 +8,13 @@ interface ProjectCardProps {
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <li className="project-card">
-      <div className="project-card__preview" aria-hidden="true">
-        {project.name}
-      </div>
+      {project.image ? (
+        <img className="project-card__image" src={project.image} alt="" />
+      ) : (
+        <div className="project-card__preview" aria-hidden="true">
+          {project.name}
+        </div>
+      )}
       <div className="project-card__content">
         <h3 className="project-card__title">{project.name}</h3>
         <div className="project-card__descriptions">
