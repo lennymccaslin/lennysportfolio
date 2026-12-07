@@ -3,6 +3,7 @@ export interface Profile {
   name: string;
   title: string;
   blurb: string;
+  contactBlurb: string;
   projectsLinkText: string;
   contactLinkText: string;
   email: string;

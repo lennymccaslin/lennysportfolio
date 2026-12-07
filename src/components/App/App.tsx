@@ -4,6 +4,7 @@ import { Skills } from "../Skills/Skills";
 import { ProjectCard } from "../ProjectCard/ProjectCard";
 import { skills } from "../../data/skills";
 import { projects } from "../../data/projects";
+import Contact from "../Contacts/Contacts";
 import "./App.css";
 
 function App() {
@@ -22,6 +23,9 @@ function App() {
         </section>
         <Skills skillGroups={skills} />
       </main>
+      <footer className="app__footer">
+        <Contact />
+      </footer>
     </>
   );
 }

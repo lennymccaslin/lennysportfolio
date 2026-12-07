@@ -9,10 +9,10 @@ export function Hero() {
       <p className="hero__title">{profile.title}</p>
       <p className="hero__bio">{profile.blurb}</p>
       <div className="hero__links">
-        <a className="hero__link hero__link--primary" href="#projects">
+        <a className="hero__link hero__link--secondary" href="#projects">
           {profile.projectsLinkText}
         </a>
-        <a className="hero__link hero__link--secondary" href="#contact">
+        <a className="hero__link hero__link--primary" href="#contact">
           {profile.contactLinkText}
         </a>
       </div>

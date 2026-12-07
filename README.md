@@ -16,6 +16,11 @@ Start the development server:
 npm run dev
 ```
 
+## Portfolio content
+
+Edit the files in `src/data` to update the portfolio content. The resume download
+uses `public/resume.pdf`; replace that file when updating the resume.
+
 ## Available scripts
 
 - `npm run dev` — start the development server

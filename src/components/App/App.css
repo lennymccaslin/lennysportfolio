@@ -1,5 +1,11 @@
 :root {
-  --header-height: 64px;
+  --header-height: 72px;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 90px;
+  }
 }
 
 .app__content {
@@ -14,6 +20,12 @@
 
 .projects__title {
   margin: 0 0 20px;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-style: normal;
+  font-size: 44px;
+  line-height: 1;
+  letter-spacing: 0;
 }
 
 .projects__list {
@@ -32,19 +44,15 @@
 }
 
 @media (max-width: 480px) {
+  .projects {
+    padding: 64px 20px;
+  }
+
+  .projects__title {
+    margin-bottom: 28px;
+  }
+
   .projects__list {
     grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 480px) {
-  :root {
-    --header-height: 112px;
-  }
-}
-
-@media (max-width: 320px) {
-  :root {
-    --header-height: 144px;
   }
 }
