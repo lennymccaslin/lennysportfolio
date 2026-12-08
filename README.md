@@ -1,6 +1,11 @@
 # Lenny's Portfolio
 
-Personal portfolio built with React, TypeScript, and Vite.
+A responsive personal portfolio showcasing my projects and skills. Visitors can
+explore project code and live sites, contact me, and download my resume.
+
+Built with React, TypeScript, Vite, and CSS.
+
+Live preview: https://lennysportfolio-sprint14-preview.vercel.app/
 
 ## Getting started
 
