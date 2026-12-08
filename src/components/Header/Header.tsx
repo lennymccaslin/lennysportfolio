@@ -32,7 +32,11 @@ export function Header() {
 
   return (
     <header className="header">
-      <a className="header__brand" href="#home" onClick={() => setIsOpen(false)}>
+      <a
+        className="header__brand"
+        href="#home"
+        onClick={() => setIsOpen(false)}
+      >
         {profile.name}
       </a>
       <button
@@ -54,16 +58,32 @@ export function Header() {
         id="header-nav"
       >
         <nav className="header__nav" aria-label="Main navigation">
-          <a className="header__link" href="#home" onClick={() => setIsOpen(false)}>
+          <a
+            className="header__link"
+            href="#home"
+            onClick={() => setIsOpen(false)}
+          >
             Home
           </a>
-          <a className="header__link" href="#projects" onClick={() => setIsOpen(false)}>
+          <a
+            className="header__link"
+            href="#projects"
+            onClick={() => setIsOpen(false)}
+          >
             Projects
           </a>
-          <a className="header__link" href="#skills" onClick={() => setIsOpen(false)}>
+          <a
+            className="header__link"
+            href="#skills"
+            onClick={() => setIsOpen(false)}
+          >
             Skills
           </a>
-          <a className="header__link" href="#contact" onClick={() => setIsOpen(false)}>
+          <a
+            className="header__link"
+            href="#contact"
+            onClick={() => setIsOpen(false)}
+          >
             Contact
           </a>
         </nav>
